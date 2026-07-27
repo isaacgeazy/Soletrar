@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\Soletrar\bin\Debug\net10.0\Soletrar.exe
+C:\Users\Isaac\Estudos\Soletrar\bin\Debug\net10.0\Soletrar.deps.json
+C:\Users\Isaac\Estudos\Soletrar\bin\Debug\net10.0\Soletrar.runtimeconfig.json
+C:\Users\Isaac\Estudos\Soletrar\bin\Debug\net10.0\Soletrar.dll
+C:\Users\Isaac\Estudos\Soletrar\bin\Debug\net10.0\Soletrar.pdb
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.dll
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\refint\Soletrar.dll
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.pdb
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\Soletrar.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\Soletrar\obj\Debug\net10.0\ref\Soletrar.dll
